@@ -43,8 +43,7 @@ After editor is submited it will send POST request to the same url which was use
 $editor = new \NMilosavljevic\PoEditor\PoEditor();
 $editor->saveFromEditor('App/Locale/en/,$translationsDTO,'messages','en');
 ```
-
-
+***
 ### readFromPoFile
 Reads translations from twig file
 #### Parameters: filePath
@@ -52,7 +51,6 @@ Reads translations from twig file
 #### Saves translations in $editor->translations. If $editor->translations is not empty, read translations are merged with already existing translations.
 #### Throws exceptions if file path is not valid
 `$translations = $editor->readFromPoFile("App\Locale\en\translations.po")`;
-***
 ### saveTranslationFiles
 #### Parameters:
 ##### directory - path to the directory where .po and .mo files should be saved
